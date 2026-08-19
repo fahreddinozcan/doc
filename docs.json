@@ -451,7 +451,8 @@
                               "redis/sdks/py/commands/bitmap/bitfield",
                               "redis/sdks/py/commands/bitmap/bitop",
                               "redis/sdks/py/commands/bitmap/bitpos",
-                              "redis/sdks/py/commands/bitmap/getbit"
+                              "redis/sdks/py/commands/bitmap/getbit",
+                              "redis/sdks/py/commands/bitmap/setbit"
                             ]
                           },
                           {
@@ -670,6 +671,7 @@
                               "redis/sdks/py/commands/string/getrange",
                               "redis/sdks/py/commands/string/getset",
                               "redis/sdks/py/commands/string/incr",
+                              "redis/sdks/py/commands/string/incrby",
                               "redis/sdks/py/commands/string/incrbyfloat",
                               "redis/sdks/py/commands/string/mget",
                               "redis/sdks/py/commands/string/mset",
